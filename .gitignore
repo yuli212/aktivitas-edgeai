@@ -1,0 +1,12 @@
+# kredensial WiFi & token platform
+kredensial.h
+
+# hasil antara notebook (dibuat ulang saat notebook dijalankan)
+dataset_siap_latih.npz
+terbaik.keras
+/model_aktivitas.h
+.ipynb_checkpoints/
+__pycache__/
+
+# hasil build Arduino
+build/
